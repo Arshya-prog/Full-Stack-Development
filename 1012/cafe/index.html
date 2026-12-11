@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            position: sticky;
+            top: 0px;
+            background-color: white;
+        }
+        .logo{
+            height: 90px;
+            width: 90px;
+        }
+        .brand{
+            color: #3e2723;
+            font-weight: 900;
+            font-size: 25px;
+        }
+        .heade>.brand{
+            text-decoration: none;
+            position: absolute;
+            top:50px;
+        }
+        .navlist{
+            display: inline;
+             
+        }
+        .navlink{
+            text-decoration: none;
+            color: #3e2723;
+            padding: 20px;
+            font-weight: 900;   
+        }
+        .navbar-nav{
+            display: flex;   
+        }
+        .navnav{
+            margin-top: 50px;
+            margin-left: 500px;
+        }
+        .heropic>img{
+            height: 650px;
+            width: 1500px;
+        }
+        .abt>h1{
+            text-align: center;
+        }
+        .abt{
+            border: 2px solid brown;
+            border-radius: 20px;
+            padding: 15px;
+            margin-top: 50px;
+            color: #3e2723;
+            background-color: rgb(225, 194, 154);
+        }
+        .vision>h1{
+            text-align: center;
+        }
+        .vision>p{
+            text-align: justify;
+        }
+        .vision{
+            border: 2px solid black;
+            height: 250px;
+            width: 500px;
+            padding: 20px;
+            border-radius: 30px;
+            background-color: bisque;
+            color: #3e2723;
+        }
+        .mission>h1{
+            text-align: center;
+        }
+        .mission>p{
+            text-align: justify;
+        }
+        .mission{
+            border: 2px solid black;
+            height: 250px;
+            width: 500px;
+            padding: 20px;
+            border-radius: 30px;
+            background-color: bisque;
+            color: #3e2723;
+        }
+        .about{
+            display: flex;
+            justify-content: space-around;
+
+        }
+        .v and m{
+            justify-content: space-around;
+            padding: 30px;
+        }
+        .card-head>img{
+            height: 350px;
+            width: 300px;
+        }
+        .card-body{
+            width: 300px;
+            p{
+                text-align: justify;
+            }
+        }
+        .card{
+            border: 1px solid brown;
+            width: 300px;
+            height: 550px;
+            padding: 10px;
+            border-radius: 20px;
+            color: #3e2723;
+        }
+        .menu-sec{
+            display: flex;
+            justify-content: space-around;
+
+        }
+        .card-foot{
+            
+            button{
+                padding: 10px;
+                border-radius: 20px;
+                border: 1px solid peru;
+                margin-left: 80px;
+                background-color:rgb(225, 194, 154) ;
+            }
+        }
+        #cnt{
+            width: 770px;
+            height: 190px;
+            line-height: 30px;
+            background-color:rgb(225, 194, 154);
+            border: 1px solid peru;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: justify;
+        }
+        .gall>img{
+            height: 400px;
+            width: 400px;
+        }
+        .gall{
+            display: flex;
+            justify-content: space-around;
+        }
+        .contact{
+            display: flex;
+            justify-content: space-around;
+            
+        }
+        .inp{
+            width: 450px;
+            border: 1px solid #3e2723;
+            padding: 15px;
+            border-radius: 30px;
+        }
+        .forms{
+            border: 1px solid #3e2723 ;
+            padding: 20px;
+            background-color:rgb(225, 194, 154) ;
+            color: #3e2723;
+            border-radius: 20px;
+        }
+        .btn{
+            border: 1px solid #3e2723;
+            background-color:#3e2723 ;
+            width: 100px;
+            height: 50px;
+            border-radius: 30px;
+            color: white;
+        }
+        footer{
+            border: 1px solid #3e2723;
+            background-color:rgb(225, 194, 154) ;
+            color: #3e2723;
+            height: 50px;
+            margin-top: 50px;
+            text-align: right;
+        }
+        .contact{
+            color: #3e2723;
+        }
+        
+        
+        
+
+        
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar-nav">
+        <div>
+           <a href="" class="heade"><img src="data:image/webp;base64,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" class="logo">
+            <span class="brand">Coffee Nest</span></a>
+        </div>
+        <div>
+            <ul class="navnav">
+                <li class="navlist"><a href="" class="navlink">HOME</a></li>
+                <li class="navlist"><a href="#about" class="navlink">ABOUT</a></li>
+                <li class="navlist"><a href="#bestsellers" class="navlink">MENU</a></li>
+                <li class="navlist"><a href="#gallery1" class="navlink">GALLERY</a></li>
+                <li class="navlist"><a href="#contact1" class="navlink">CONTACT</a></li>
+            </ul>
+        </div>
+        </nav>
+        <div class="heropic" id="her01">
+            <img src="Cozy Coffee Nest at Night.png" class="hero" >
+        </div>
+        <div class="abt" id="about">
+            <div class="v and m"></div>
+            <h1># ABOUT US</h1>
+
+<h1>Welcome to **Coffee Nest!**</h1>
+<p>Coffee Nest is a cozy little place where coffee lovers come together to enjoy great taste, good vibes, and beautiful moments.
+We serve freshly brewed coffee, delicious cappuccinos, creamy lattes, refreshing cold coffees, and tasty snacks prepared with love and care.
+Whether you want to catch up with friends, spend quality time with family, study, or simply enjoy a peaceful coffee break, Coffee Nest is the perfect place for you.
+</p>
+<br>
+<br>
+<div class="about">
+<div class="vision">
+    <h1>## OUR VISION</h1>
+<p>At **Coffee Nest**, our vision is to become everyone's favourite coffee destination by creating a warm, welcoming, and relaxing space where people can connect, share happiness, and enjoy every sip.
+We aim to serve high-quality coffee, introduce new flavours, and deliver memorable experiences through excellent taste, creativity, and friendly service.
+Our dream is to make Coffee Nest more than just a café a place where every cup brings comfort, joy, and togetherness.
+</p>
+
+</div>
+<div class="mission">
+    <h1>## OUR MISSION</h1>
+
+<p>At **Coffee Nest**, our mission is to serve freshly prepared, delicious, and high-quality coffee that brings happiness to every customer.
+We are committed to providing excellent customer service, maintaining quality and hygiene, and creating a comfortable atmosphere where everyone feels welcome.
+We strive to offer a variety of beverages and tasty snacks at affordable prices while making every visit a memorable experience.
+</p>
+</div>
+</div>
+</div>
+<h1 align="center" id="bestsellers" style="color: #3e2723;">Our Best Sellers</h1>
+ <section class="menu-sec">
+        <div class="card">
+            <div class="card-head">
+                <img src="latte.png" alt="latte coffee" title="latte coffee">
+                <h2>Latte Coffee</h2>
+            </div>
+            <div class="card-body">
+                    <p>A caffee latte is a mild, creamy espresso-based drink made with one or two shots of espresso, a generous amount of steamed milk, and a thin top layer of microfoam.</p>
+            </div>
+            <div class="card-foot">
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <img src="cappuccino.png" alt="Cappuccino coffee" title="Cappuccino coffee">
+                <h2>Cappuccino Coffee</h2>
+            </div>
+            <div class="card-body">
+                    <p>A cappuccino is a classic Italian espresso-based coffee drink defined by its bold coffee flavor, balanced milk ratio, and thick, airy cap of milk foam.</p>
+            </div>
+            <div class="card-foot">
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <img src="esspresso.png" alt="Esspresso coffee" title="Esspresso coffee">
+                <h2>Esspresso Coffee</h2>
+            </div>
+            <div class="card-body">
+                    <p>Espresso is a concentrated, full-bodied coffee brewed by forcing hot water under high pressure through finely ground coffee beans.</p></div>
+            <div class="card-foot">
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <img src="flat white.png" alt="Flat White coffee" title="Flat White coffee">
+                <h2>Flat White Coffee</h2>
+            </div>
+            <div class="card-body">
+                    <p>A flat white is a velvety espresso-based coffee drink made with a double shot of espresso (or ristretto) topped with steamed milk and a very thin, glossy layer of microfoam</p>
+            </div>
+            <div class="card-foot">
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <br>
+    <div class="gallery" id="gallery1" style="color: #3e2723;">
+        <h1 style="text-align: center;">Gallery</h1>
+        <div class="gall">
+            <img src="Cozy Coffee Nest Café Gathering.png" class="imgs">
+            <img src="Cozy Coffee Nest Café Interior.png" class="imgs">
+            <img src="Warm Coffee Nest Café Tabletop.png" class="imgs">
+        </div>
+    </div>
+    <h1 style="text-align: center;">Contact </h1>
+    <br><br><br>
+    <div class="contact" id="contact1">
+        
+    <br>
+ <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30305.671779446184!2d79.45262395442644!3d18.29204919646874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3331858abd3e59%3A0x23731f378e7b39ac!2sJammikunta%2C%20Telangana%20505122!5e0!3m2!1sen!2sin!4v1796981670689!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="forms">
+            <!-- Change or deletion of the name attributes in the input tag will lead to empty values on record submission-->
+<form action='https://forms.zohopublic.in/arshiyasony1gm1/form/Feedback/formperma/EssI3c1EXp7mKmwPasw0K9gs7TdEQAb_uRpJ7qKLz0E/htmlRecords/submit' name='form' id='form' method='POST' accept-charset='UTF-8' enctype='multipart/form-data'>
+<input type="hidden" name="zf_referrer_name" value=""><!-- To Track referrals , place the referrer name within the " " in the above hidden input field -->
+<input type="hidden" name="zf_redirect_url" value=""><!-- To redirect to a specific page after record submission , place the respective url within the " " in the above hidden input field -->
+<input type="hidden" name="zc_gad" value=""><!-- If GCLID is enabled in Zoho CRM Integration, click details of AdWords Ads will be pushed to Zoho CRM -->
+<h2>Feedback</h2>
+<p></p>
+<label>Name</label>
+<br><br>
+<input type="text" maxlength="255" name="Name_First" fieldType=7 placeholder="First name" class="inp"/>
+
+<br>
+<br>
+<input type="text" maxlength="255" name="Name_Last" fieldType=7 placeholder="Last name" class="inp"/>
+
+<br>
+
+<br>
+<input type="text" compname="PhoneNumber" name="PhoneNumber_countrycode" phoneFormat="1" isCountryCodeEnabled=false maxlength="20" value="" fieldType=11 id="international_PhoneNumber_countrycode" placeholder="Phone Number" class="inp"/>
+<br><br>
+<br>
+<label><div>Give your Feedback</div></label><br>
+<input type="text" placeholder="" class="inp">
+<br>
+<br>
+<br>
+
+<button type="submit" class="btn"><em>Submit</em></button></form>
+      </div>
+    </div>
+        <footer>
+            <p>&copy; All credits and Copywrights are Reserved</p>
+        </footer>
+        </div>
+
+    
+</body>
+</html>
